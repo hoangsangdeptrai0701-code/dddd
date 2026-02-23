@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chuyến Du Lịch Đà Lạt</title>
+
+<style>
+html{scroll-behavior:smooth;}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f4f9f9;
+}
+
+header{
+    background:url("https://i.ibb.co/Jws24ynF/backround.jpg") center/cover no-repeat;
+    height:75vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.header-content{
+    background:rgba(0,0,0,0.4);
+    padding:30px;
+    border-radius:15px;
+}
+
+.header-content h1{
+    color:red;
+    font-size:50px;
+    text-shadow:3px 3px 6px black;
+    margin-bottom:15px;
+}
+
+.info p{
+    color:white;
+    margin:4px 0;
+    text-shadow:2px 2px 5px black;
+}
+
+.slogan{
+    font-style:italic;
+    font-weight:bold;
+}
+
+nav{
+    background:#2E8B57;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{color:yellow;}
+
+section{
+    padding:60px;
+    text-align:center;
+}
+
+h2{
+    color:#2E8B57;
+    margin-bottom:20px;
+}
+
+p{
+    max-width:800px;
+    margin:auto;
+    margin-bottom:20px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+    max-width:900px;
+    margin:auto;
+}
+
+.gallery img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    background:#0077b6;
+    color:white;
+    padding:40px 20px;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-evenly;
+    max-width:1000px;
+    margin:auto;
+    flex-wrap:wrap;
+}
+
+.footer-box{
+    width:40%;
+    min-width:250px;
+}
+
+.footer-box h3{
+    color:#ffd60a;
+    margin-bottom:15px;
+}
+
+footer hr{
+    margin:30px auto;
+    width:80%;
+    border:0;
+    height:1px;
+    background:rgba(255,255,255,0.3);
+}
+
+.copyright{
+    text-align:center;
+    font-size:14px;
+    opacity:.9;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="header-content">
+<h1>Chuyến Du Lịch Đà Lạt</h1>
+<h1>(3 ngày 2 đêm)</h1>
+
+<div class="info">
+<p>Trường Trung Học Phổ Thông Huỳnh Văn Nghệ</p>
+<p>Lớp: 12.9</p>
+<p>Nhóm: Cặp Bài Trùng</p>
+<p class="slogan">"Cùng Nhau Phát Triển - Cố Gắng Từng Ngày"</p>
+</div>
+</div>
+</header>
+
+<nav>
+<a href="#duongdi">Khung Cảnh Đường Đi</a>
+<a href="#ngay1">Ngày Thứ Nhất</a>
+<a href="#ngay2">Ngày Thứ Hai</a>
+<a href="#ngay3">Ngày Thứ Ba</a>
+<a href="#khoanhkhac">Khoảnh Khắc</a>
+</nav>
+
+<section id="duongdi">
+<h2>1. Khung Cảnh Đường Đi Tới Đà Lạt</h2>
+<p>Đà Lạt nổi tiếng với khí hậu mát mẻ quanh năm.</p>
+<p>Phong cảnh thiên nhiên thơ mộng.</p>
+<p>Những cung đường quanh co uốn lượn.</p>
+
+<div class="gallery">
+<img src="https://i.ibb.co/4wrnkyxz/kc1.jpg">
+<img src="https://i.ibb.co/GQMpvzRW/kc2.jpg">
+<img src="https://i.ibb.co/MkqwYjPv/kc3.jpg">
+</div>
+</section>
+
+<section id="ngay1">
+<h2>2. Ngày Thứ Nhất</h2>
+<p>Check-in Quảng Trường Đà Lạt</p>
+<p>Tham quan chợ Đà Lạt</p>
+<p>Giao lưu Cồng Chiêng Tây Nguyên</p>
+
+<div class="gallery">
+<img src="https://i.ibb.co/20NTZkmz/congchiengngay1.jpg">
+<img src="https://i.ibb.co/kV0jMCXb/chodemngay1.jpg">
+<img src="https://i.ibb.co/CkTyZGt/quangtruongngay1.jpg">
+</div>
+</section>
+
+<section id="ngay2">
+<h2>3. Ngày Thứ Hai</h2>
+<p>Vui chơi tại Mongo Land</p>
+<p>Check-in Nhà Thờ Mai Anh</p>
+<p>Tham gia đêm Gala</p>
+
+<div class="gallery">
+<img src="https://i.ibb.co/G4BvJPGQ/mongolandngay2.jpg">
+<img src="https://i.ibb.co/1fXTy0Tm/nhathongay2.jpg">
+<img src="https://i.ibb.co/QjQJD5wt/demgalangay2.jpg">
+</div>
+</section>
+
+<section id="ngay3">
+<h2>4. Ngày Thứ Ba</h2>
+<p>Tham quan Làng Hoa Nhật Bản</p>
+<p>Check-in Thiền Viện Trúc Lâm</p>
+
+<div class="gallery">
+<img src="https://i.ibb.co/fVgWWHCs/langhoangay3.jpg">
+<img src="https://i.ibb.co/pjsbv4cW/hoangay3.jpg">
+<img src="https://i.ibb.co/k6vS6Hsg/thienvienngay3.jpg">
+</div>
+</section>
+
+<section id="khoanhkhac">
+<h2>5. Những Khoảnh Khắc</h2>
+<p>Những tiếng cười và những bức ảnh tập thể sẽ mãi là kỷ niệm đẹp của tuổi học trò.</p>
+
+<div class="gallery">
+<img src="https://i.ibb.co/Q7cs39hK/kk1.jpg">
+<img src="https://i.ibb.co/VKzv38g/kk2.jpg">
+<img src="https://i.ibb.co/pvyfgp0T/kk3.jpg">
+<img src="https://i.ibb.co/rRF8DnBJ/kk4.jpg">
+<img src="https://i.ibb.co/zy26bCY/kk5.jpg">
+<img src="https://i.ibb.co/W4mdc7ML/kk6.jpg">
+<img src="https://i.ibb.co/wZmHpWCZ/kk8.jpg">
+<img src="https://i.ibb.co/N6d95Rny/kk9.jpg">
+<img src="https://i.ibb.co/sdGGTQsX/kk7.jpg">
+</div>
+</section>
+
+<footer>
+<div class="footer-container">
+
+<div class="footer-box">
+<h3>📞 Thông Tin Liên Hệ</h3>
+<p>Email: thpthvnbinhduong@gmail.com</p>
+<p>Nguyễn Hoàng Sang - 34</p>
+<p>Nguyễn Ngọc Khanh - 18</p>
+</div>
+
+<div class="footer-box">
+<h3>🚍 Thông Tin Chuyến Đi</h3>
+<p>Lớp: 12.9</p>
+<p>Nhóm: Cặp Bài Trùng</p>
+<p>Trường: THPT Huỳnh Văn Nghệ</p>
+<p>Chuyến đi: 23-25/01/2026</p>
+</div>
+
+</div>
+
+<hr>
+
+<p class="copyright">12.9 - THPT Huỳnh Văn Nghệ</p>
+<p class="copyright">Năm học 2025 - 2026</p>
+</footer>
+
+</body>
+</html>
